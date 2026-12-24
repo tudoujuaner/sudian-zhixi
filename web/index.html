@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>宿电智析 · 宿舍用电行为图鉴</title>
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d2430'/%3E%3Cpath d='M36 8 18 36h11l-3 20 20-30H34z' fill='%23d99a5d'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#app">跳到主要内容</a>
+<header class="topbar">
+  <div class="brand">
+    <span class="bolt" aria-hidden="true"></span>
+    <span class="brand-text">
+      <strong>宿电智析</strong>
+      <small>宿舍用电行为图鉴 V2.1</small>
+    </span>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="主导航"></nav>
+  <div class="session" id="session"></div>
+</header>
+
+<main id="app" class="app" tabindex="-1"></main>
+
+<footer class="footer">
+  <p>本问卷用于课程研究与宿舍用电行为分析；不收集姓名、学号、手机号和具体门牌号；宿舍总电量自愿填写；个人答案不向室友逐条展示。</p>
+  <p class="dim">人物与地点是创意化表达，不是科学人格、心理或社会身份诊断。宿舍是聚类单位，多人填写不会增加宿舍样本量。</p>
+</footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 id="modalTitle"></h2>
+      <button class="icon-btn" data-action="close-modal" aria-label="关闭">×</button>
+    </div>
+    <div id="modalBody" class="modal-body"></div>
+    <div id="modalFoot" class="modal-foot"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+# --- 运行时数据与密钥：绝对不要提交 ---
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+data/admin.key
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+*.p12
+*.pfx
+backups/
+reports/logs/
+reports/ui/
+*.log
+
+# --- Python / Node 依赖 ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+node_modules/
+.pytest_cache/
+
+# --- 编辑器/系统 ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- 生成的报告（可按需提交，默认忽略以减小仓库体积） ---
+宿电智析_V2.1_实施报告.docx
+宿电智析_V2.0_实施报告.docx
